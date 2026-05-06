@@ -19,6 +19,6 @@
     ---
 
     ## Meu sonho é:
-    - Conhecer diversos países;
-    - Me formar em Biomedicina;
-    - 
+    - ✈️ Conhecer diversos países;
+    - ⚕️ Me formar em Biomedicina;
+      
